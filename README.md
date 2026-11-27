@@ -25,8 +25,9 @@
 <br>
 
 <p align="center">
-  <img src="./mercury.png" alt="Screenshot of Mercury Desktop" width="900">
+  <img src="https://raw.githubusercontent.com/elkenson/elkenson/main/assets/mercury-example.png" alt="Screenshot of Mercury Desktop" width="900">
 </p>
+
 
 Mercury is a desktop app for analyzing and auditing Android packages over time. Pull versions from public repositories (or drop in APK samples you already have), then see a variety of features and how that picture changes release to release with chronological visualizations.
 
