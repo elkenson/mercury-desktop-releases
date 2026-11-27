@@ -72,6 +72,9 @@ Pick an app, select the versions you care about, and see its history unfold. Tra
 ### Match against hints
 Mercury ships a tentative list of complementary data and hints for domains, companies, SDKs, and native libs. Hints are labeled when something matches, so the raw technical signals are easier to understand. This data is a work in progress and is still being verified, so treat matches as leads, not facts, until you've confirmed them.
 
+### Contextual Events
+We are testing how Mercury can help certain research tasks by displaying external events (ownership changes, rebrands, regulatory actions, etc) alongside an app's versions, to help see whether a change in an app lines up with something happening in the world around it. This feature is currently in testing and includes AI-suggested events that may be incomplete or wrong. These events are suggestions only and are not findings or statements by Elkenson. Verify each one against primary sources before drawing conclusions.
+
 ### Highlight countries
 Color heatmaps by curated country hints on matched entities (operator / HQ). When Mercury has a match, technical indicators are colored by country, and country flags and entity labels show on the interactive visualization.
 
@@ -98,4 +101,4 @@ Save interactive HTML graphs and offline views so you can share and save your fi
 > [!CAUTION]
 > Catalog labels (domains, companies, SDKs, permissions, native libs) are a tentative list of attribution hints and are still undergoing verification. Treat them as a starting point for investigation, not established facts. Always double-check before publishing or sharing results.
 
-Mercury is provided **as-is** for research and education. It is not a store and not legal advice. The authors make **no warranty** of any kind and are **not liable** for damages, data loss, misuse, terms-of-service violations, illegal use, or anything else that comes from running or relying on this tool. You alone are responsible for what you analyze and how you use the results. Use at your own risk.
+Mercury is provided **as-is** for research and education. It is not a store and not legal advice. The authors make **no warranty** of any kind and are **not liable** for damages, data loss, misuse, terms-of-service violations, illegal use, or anything else that comes from running or relying on this tool. This includes any data that ships with Mercury, such as hints and contextual events, some of which was generated with AI and has not been fully verified. You alone are responsible for what you analyze and how you use the results. Use at your own risk.
