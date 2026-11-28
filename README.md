@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Mercury Desktop</h1>
+  <h1>Mercury Desktop <img src="./assets/elkbot.svg" alt="" width="30"></h1>
   <p><strong>Analyze and visualize Android apps over time.</strong></p>
 
   <p>
