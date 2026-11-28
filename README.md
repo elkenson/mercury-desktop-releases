@@ -70,6 +70,10 @@ Everything required is already bundled into the installable `.dmg`.
 ### Follow an app across versions
 Pick an app, select the versions you care about, and see its history unfold. Traits appear in a chronological heatmap. You can look at connectivity, permissions, SDKs, and native libraries all in the same way, and cross-reference traits with companies and operators.
 
+<p align="center">
+  <img src="./assets/mercury-companies.png" alt="Mercury graph view: companies detected in each version of an app, with a hover popup showing the matched domain" width="900">
+</p>
+
 ### Match against hints
 Mercury ships a tentative list of complementary data and hints for domains, companies, SDKs, and native libs. Hints are labeled when something matches, so the raw technical signals are easier to understand. This data is a work in progress and is still being verified, so treat matches as leads, not facts, until you've confirmed them.
 
@@ -79,11 +83,17 @@ We are testing how Mercury can help certain research tasks by displaying externa
 ### Highlight countries
 Color heatmaps by curated country hints on matched entities (operator / HQ). When Mercury has a match, technical indicators are colored by country, and country flags and entity labels show on the interactive visualization.
 
+<p align="center">
+  <img src="./assets/mercury-map.png" alt="Mercury map view: countries of the companies added between two versions of an app" width="900">
+</p>
+
 ### Compare apps side by side
 Load two or more packages and see what's shared versus what's unique between them. Useful when you're checking related apps, rebrands, geotwins, or "same company, different skin" situations. Overlap, outliers, and network graphs help you see the relationships quickly.
 
 ### Find what's actually in the package
 Browse strings and classes, check signing certificates, and run through a checklist of known frameworks, packers, SDKs, and native libs. Good for answering a range of questions without opening a dozen tools.
+
+<p align="center"> <img src="./assets/mercury-libs.png" alt="Mercury features view: native libraries matched with hints" width="900"> </p>
 
 > [!TIP]
 > Unpacking isn't supported in Mercury. If you have a packed or otherwise hard sample, reach out to our team through [our website](https://elkenson.com). We can help perform bespoke analysis in these cases, including memory forensics and dynamic analysis.
@@ -93,6 +103,8 @@ Coverage of Mercury is expanding beyond plain Java/Kotlin apps. Flutter apps are
 
 ### Spot churn between releases
 See small changes in what was added or removed from one version to the next. When a new domain, permission, or library appears or disappears, it's easy to spot in the granular churn view.
+
+<p align="center"> <img src="./assets/mercury-churn.png" alt="Mercury churn view: domains and companies added or removed between versions" width="900"> </p>
 
 ### Export your findings
 Save interactive HTML graphs and offline views so you can share and save your findings. You can also copy the current chart as plain text, formatted for pasting straight into an AI chat.
