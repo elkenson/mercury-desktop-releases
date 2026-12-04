@@ -56,6 +56,12 @@ Everything required is already bundled into the installable `.dmg`.
 
 ## How Mercury works
 
+<div align="center">
+
+![Mercury Graph walkthrough](https://raw.githubusercontent.com/elkenson/elkenson/main/assets/graph-walk.svg)
+
+</div>
+
 1. **Search** for an app (or enter a package name you already know).
 2. **Choose** versions available from a repository listing, or add your own APK samples to Mercury.
 3. **Analyze** — Mercury scans for a variety of technical traits and indicators.
