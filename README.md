@@ -54,7 +54,7 @@ Everything required is already bundled into the installable `.dmg`.
 > [!NOTE]
 > The builds are not code-signed yet, so a Gatekeeper prompt is expected.
 
-## How Mercury works
+## Using Mercury
 
 <div align="center">
 
